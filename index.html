@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: transparent;
+    font-family: 'EB Garamond', Georgia, serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 460px;
+    background: #f7f4f0;
+    border: 0.5px solid #c8c0b4;
+    position: relative;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 8px; left: 8px; right: 8px; bottom: 8px;
+    border: 0.5px solid #c8c0b4;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .inner {
+    padding: 3rem 2.8rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .rule {
+    width: 40px;
+    height: 1px;
+    background: #8a7f74;
+    margin-bottom: 2rem;
+  }
+
+  .label {
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #8a7f74;
+    margin-bottom: 2.5rem;
+  }
+
+  .salutation {
+    font-size: 17px;
+    font-style: italic;
+    color: #2a231d;
+    margin-bottom: 1.8rem;
+  }
+
+  .body-text {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #2a231d;
+  }
+
+  .body-text p + p {
+    margin-top: 1.3rem;
+  }
+
+  .body-text em {
+    font-style: italic;
+  }
+
+  .close {
+    margin-top: 2.4rem;
+    font-size: 17px;
+    font-style: italic;
+    color: #5a4f46;
+  }
+
+  .sig {
+    margin-top: 0.5rem;
+    font-size: 22px;
+    font-style: italic;
+    color: #2a231d;
+  }
+
+  .bottom-rule {
+    width: 40px;
+    height: 1px;
+    background: #8a7f74;
+    margin-top: 2rem;
+    margin-left: auto;
+  }
+</style>
+
+<div class="card">
+  <div class="inner">
+    <div class="rule"></div>
+    <div class="label">An apology</div>
+
+    <div class="salutation">My love,</div>
+
+    <div class="body-text">
+      <p>
+        I forgot our anniversary. There is no softening that sentence, and I will not try.
+      </p>
+      <p>
+        What hurts me most is not the oversight itself — it is what it must have felt like to you. To have a day that marks something real between us pass without acknowledgment. That silence was not indifference, but I understand if it felt like it.
+      </p>
+      <p>
+        You deserve a partner whose attention does not slip on the days that matter. I fell short of that. I am sorry — not in the way people say it to move past discomfort, but in the way that sits with me and asks something of me.
+      </p>
+      <p>
+        I intend to do better. Not as a promise made under pressure, but because you are worth the care.
+      </p>
+    </div>
+
+    <div class="close">With all the sincerity I have,</div>
+    <div class="sig">yours.</div>
+
+    <div class="bottom-rule"></div>
+  </div>
+</div>
